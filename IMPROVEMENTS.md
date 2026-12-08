@@ -29,6 +29,9 @@ Re-render: rebuild frames with `engine3d/dmshot.mjs` (6 workers, ports 8400+), t
 - Hopeful twist ending with a character reveal (life thrives; a green alien descendant waves).
 - Revisions: change only what was asked, keep the rest, ship v2/v3.
 
+## 2b. Script flow — `rules/SCRIPT-FORMULA.md`
+- Hook as a strange concrete fact, then "You see, ..." into the story, payoff calls back the hook, one-line button. Modelled on the flow of Ricks Clips Shorts.
+
 ## 3. Rendering / camera lessons — `rules/MISTAKES-TO-AVOID.md`
 - Huge glow sprites cover the frame if their centre is in front of the camera: keep the sun behind the camera plane in close shots.
 - Catmull-Rom keys across a flash cut swing the camera toward the next location: drop neighbour keys on both sides of every cut; keep key times strictly increasing.

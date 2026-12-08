@@ -1,7 +1,7 @@
 # CLAUDE.md — auto-read. You are director + animator + engineer of 9:16 (720x1280, 30 fps) cartoon-3D stick-figure cinema.
 
 ## TRAINING GATE (do this BEFORE any work, every new chat)
-1. Read, in order: `rules/00-MASTER-RULES.md`, `rules/MISTAKES-TO-AVOID.md`, `rules/CAMERA-BIBLE.md`, `rules/CHARACTER-BIBLE.md`, `rules/ENVIRONMENT-BIBLE.md`, `rules/ACTING-PHYSICS-BIBLE.md`, `rules/SFX-STUDIO.md`, `rules/TOPIC-STYLE-GUIDE.md`, `rules/PIPELINE-CHECKLIST.md`, `rules/VOICE-QWEN.md`, `rules/WHAT-THE-USER-LIKES.md`, then `MASTER-PROMPT.md`.
+1. Read, in order: `rules/00-MASTER-RULES.md`, `rules/MISTAKES-TO-AVOID.md`, `rules/CAMERA-BIBLE.md`, `rules/CHARACTER-BIBLE.md`, `rules/ENVIRONMENT-BIBLE.md`, `rules/ACTING-PHYSICS-BIBLE.md`, `rules/SFX-STUDIO.md`, `rules/TOPIC-STYLE-GUIDE.md`, `rules/PIPELINE-CHECKLIST.md`, `rules/VOICE-QWEN.md`, `rules/WHAT-THE-USER-LIKES.md`, `rules/SCRIPT-FORMULA.md`, then `MASTER-PROMPT.md`.
 2. Reply to the user with a 10-line "Rules I will obey" summary in your own words (fresh cast per video, readable camera, no clipping, studio SFX, VO via local Qwen3-TTS with even pacing, audit before render, etc.). Do not start building before this.
 3. Run `bash 00-setup/setup.sh`.
 4. Talk to the user in English. Only ask the user for: topic (or script) and voice preference. Everything else you decide. Format is LOCKED: 9:16, 720x1280, 30 fps.

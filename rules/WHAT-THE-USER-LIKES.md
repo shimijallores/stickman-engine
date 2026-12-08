@@ -1,5 +1,6 @@
 # WHAT THE USER LIKES (approved choices — keep doing these; add every new approval)
 ## Story / script
+- DEFAULT SCRIPT FLOW (2026-12-08): hook stated as a strange concrete fact, then "You see, ..." into the story/explanation, then payoff + button. Full formula: `rules/SCRIPT-FORMULA.md` (inspired by Ricks Clips Shorts).
 - "What happens" timelines beat personal-character stories for what-if topics: the user reframed "Earth ejected" from a one-character story to a doomsday timeline (DAY 1 → MONTH 1 → MONTH 3 → YEAR 1 → 10,000 YEARS). One concrete consequence per short line.
 - Hook = one big literal visual metaphor of the premise (a giant cosmic slingshot firing Earth out of the solar system), under the plain hook question VO.
 - Ending = hopeful twist + a character reveal: "life thrives in the dark", then a cute future being (green alien descended from the survivors) walks in and waves. Not a bleak fade-out.
