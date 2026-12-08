@@ -1,0 +1,10 @@
+# dependencies (reinstall with 00-setup/setup.sh / npm install / pip)
+node_modules/
+.venv-qwentts/
+__pycache__/
+*.pyc
+# render output (regenerate with the *shot.mjs tools)
+engine3d/out/
+*.log
+.DS_Store
+Thumbs.db

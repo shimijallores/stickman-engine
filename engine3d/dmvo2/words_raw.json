@@ -1,0 +1,727 @@
+[
+ {
+  "word": "What",
+  "start": 0.9,
+  "end": 1.26
+ },
+ {
+  "word": "if",
+  "start": 1.26,
+  "end": 1.58
+ },
+ {
+  "word": "Earth",
+  "start": 1.58,
+  "end": 1.93
+ },
+ {
+  "word": "got",
+  "start": 1.93,
+  "end": 2.21
+ },
+ {
+  "word": "kicked",
+  "start": 2.21,
+  "end": 2.88
+ },
+ {
+  "word": "out",
+  "start": 2.88,
+  "end": 3.15
+ },
+ {
+  "word": "of",
+  "start": 3.15,
+  "end": 3.3
+ },
+ {
+  "word": "the",
+  "start": 3.3,
+  "end": 3.4
+ },
+ {
+  "word": "solar",
+  "start": 3.4,
+  "end": 3.91
+ },
+ {
+  "word": "system",
+  "start": 3.91,
+  "end": 4.49
+ },
+ {
+  "word": "Day",
+  "start": 4.97,
+  "end": 5.59
+ },
+ {
+  "word": "one",
+  "start": 5.59,
+  "end": 6.25
+ },
+ {
+  "word": "A",
+  "start": 6.91,
+  "end": 7.06
+ },
+ {
+  "word": "passing",
+  "start": 7.06,
+  "end": 7.51
+ },
+ {
+  "word": "star",
+  "start": 7.51,
+  "end": 8.04
+ },
+ {
+  "word": "yanks",
+  "start": 8.27,
+  "end": 8.68
+ },
+ {
+  "word": "us",
+  "start": 8.68,
+  "end": 9.0
+ },
+ {
+  "word": "off",
+  "start": 9.0,
+  "end": 9.24
+ },
+ {
+  "word": "our",
+  "start": 9.24,
+  "end": 9.4
+ },
+ {
+  "word": "orbit",
+  "start": 9.4,
+  "end": 9.95
+ },
+ {
+  "word": "Nobody",
+  "start": 10.39,
+  "end": 10.9
+ },
+ {
+  "word": "feels",
+  "start": 10.9,
+  "end": 11.39
+ },
+ {
+  "word": "a",
+  "start": 11.39,
+  "end": 11.5
+ },
+ {
+  "word": "thing",
+  "start": 11.63,
+  "end": 12.07
+ },
+ {
+  "word": "Month",
+  "start": 12.48,
+  "end": 12.9
+ },
+ {
+  "word": "one",
+  "start": 12.9,
+  "end": 13.42
+ },
+ {
+  "word": "The",
+  "start": 13.85,
+  "end": 13.96
+ },
+ {
+  "word": "sun",
+  "start": 13.96,
+  "end": 14.49
+ },
+ {
+  "word": "is",
+  "start": 14.49,
+  "end": 14.73
+ },
+ {
+  "word": "shrinking",
+  "start": 14.73,
+  "end": 15.61
+ },
+ {
+  "word": "Summer",
+  "start": 15.94,
+  "end": 16.69
+ },
+ {
+  "word": "never",
+  "start": 17.08,
+  "end": 17.53
+ },
+ {
+  "word": "comes",
+  "start": 17.53,
+  "end": 18.14
+ },
+ {
+  "word": "Month",
+  "start": 18.56,
+  "end": 18.92
+ },
+ {
+  "word": "three",
+  "start": 18.92,
+  "end": 19.49
+ },
+ {
+  "word": "The",
+  "start": 19.78,
+  "end": 19.9
+ },
+ {
+  "word": "sun",
+  "start": 19.9,
+  "end": 20.23
+ },
+ {
+  "word": "is",
+  "start": 20.23,
+  "end": 20.37
+ },
+ {
+  "word": "the",
+  "start": 20.37,
+  "end": 20.49
+ },
+ {
+  "word": "size",
+  "start": 20.49,
+  "end": 21.06
+ },
+ {
+  "word": "of",
+  "start": 21.06,
+  "end": 21.17
+ },
+ {
+  "word": "a",
+  "start": 21.17,
+  "end": 21.22
+ },
+ {
+  "word": "coin",
+  "start": 21.22,
+  "end": 21.91
+ },
+ {
+  "word": "Crops",
+  "start": 22.35,
+  "end": 22.75
+ },
+ {
+  "word": "die",
+  "start": 22.75,
+  "end": 23.14
+ },
+ {
+  "word": "Snow",
+  "start": 23.55,
+  "end": 23.89
+ },
+ {
+  "word": "falls",
+  "start": 23.89,
+  "end": 24.33
+ },
+ {
+  "word": "on",
+  "start": 24.33,
+  "end": 24.43
+ },
+ {
+  "word": "the",
+  "start": 24.43,
+  "end": 24.54
+ },
+ {
+  "word": "equator",
+  "start": 24.54,
+  "end": 25.12
+ },
+ {
+  "word": "Year",
+  "start": 25.5,
+  "end": 25.89
+ },
+ {
+  "word": "one",
+  "start": 25.89,
+  "end": 26.36
+ },
+ {
+  "word": "The",
+  "start": 26.87,
+  "end": 26.96
+ },
+ {
+  "word": "sun",
+  "start": 26.96,
+  "end": 27.29
+ },
+ {
+  "word": "is",
+  "start": 27.29,
+  "end": 27.46
+ },
+ {
+  "word": "just",
+  "start": 27.46,
+  "end": 27.76
+ },
+ {
+  "word": "another",
+  "start": 27.76,
+  "end": 28.2
+ },
+ {
+  "word": "star",
+  "start": 28.2,
+  "end": 28.8
+ },
+ {
+  "word": "The",
+  "start": 29.28,
+  "end": 29.36
+ },
+ {
+  "word": "surface",
+  "start": 29.36,
+  "end": 29.93
+ },
+ {
+  "word": "hits",
+  "start": 29.93,
+  "end": 30.17
+ },
+ {
+  "word": "minus",
+  "start": 30.17,
+  "end": 30.64
+ },
+ {
+  "word": "seventy",
+  "start": 30.64,
+  "end": 31.34
+ },
+ {
+  "word": "The",
+  "start": 31.78,
+  "end": 32.02
+ },
+ {
+  "word": "oceans",
+  "start": 32.02,
+  "end": 32.54
+ },
+ {
+  "word": "freeze",
+  "start": 32.54,
+  "end": 33.11
+ },
+ {
+  "word": "from",
+  "start": 33.11,
+  "end": 33.28
+ },
+ {
+  "word": "the",
+  "start": 33.28,
+  "end": 33.37
+ },
+ {
+  "word": "top",
+  "start": 33.37,
+  "end": 33.75
+ },
+ {
+  "word": "down",
+  "start": 33.75,
+  "end": 34.27
+ },
+ {
+  "word": "and",
+  "start": 34.47,
+  "end": 34.75
+ },
+ {
+  "word": "that",
+  "start": 34.75,
+  "end": 35.07
+ },
+ {
+  "word": "ice",
+  "start": 35.07,
+  "end": 35.46
+ },
+ {
+  "word": "becomes",
+  "start": 35.46,
+  "end": 36.05
+ },
+ {
+  "word": "a",
+  "start": 36.05,
+  "end": 36.09
+ },
+ {
+  "word": "lid",
+  "start": 36.09,
+  "end": 36.54
+ },
+ {
+  "word": "trapping",
+  "start": 36.82,
+  "end": 37.31
+ },
+ {
+  "word": "heat",
+  "start": 37.31,
+  "end": 37.64
+ },
+ {
+  "word": "from",
+  "start": 37.64,
+  "end": 37.87
+ },
+ {
+  "word": "Earth's",
+  "start": 37.87,
+  "end": 38.3
+ },
+ {
+  "word": "core",
+  "start": 38.3,
+  "end": 38.75
+ },
+ {
+  "word": "The",
+  "start": 39.13,
+  "end": 39.22
+ },
+ {
+  "word": "survivors",
+  "start": 39.22,
+  "end": 39.9
+ },
+ {
+  "word": "move",
+  "start": 39.9,
+  "end": 40.19
+ },
+ {
+  "word": "underground",
+  "start": 40.19,
+  "end": 41.15
+ },
+ {
+  "word": "huddled",
+  "start": 41.15,
+  "end": 41.54
+ },
+ {
+  "word": "around",
+  "start": 41.54,
+  "end": 41.93
+ },
+ {
+  "word": "geothermal",
+  "start": 41.93,
+  "end": 42.79
+ },
+ {
+  "word": "and",
+  "start": 42.79,
+  "end": 43.1
+ },
+ {
+  "word": "nuclear",
+  "start": 43.1,
+  "end": 43.58
+ },
+ {
+  "word": "power",
+  "start": 43.58,
+  "end": 44.05
+ },
+ {
+  "word": "Ten",
+  "start": 44.44,
+  "end": 44.86
+ },
+ {
+  "word": "thousand",
+  "start": 44.86,
+  "end": 45.44
+ },
+ {
+  "word": "years",
+  "start": 45.44,
+  "end": 46.1
+ },
+ {
+  "word": "The",
+  "start": 46.37,
+  "end": 46.53
+ },
+ {
+  "word": "ice",
+  "start": 46.53,
+  "end": 46.94
+ },
+ {
+  "word": "is",
+  "start": 46.94,
+  "end": 47.15
+ },
+ {
+  "word": "a",
+  "start": 47.15,
+  "end": 47.19
+ },
+ {
+  "word": "kilometer",
+  "start": 47.19,
+  "end": 47.85
+ },
+ {
+  "word": "thick",
+  "start": 47.85,
+  "end": 48.21
+ },
+ {
+  "word": "Eventually",
+  "start": 48.62,
+  "end": 49.42
+ },
+ {
+  "word": "the",
+  "start": 49.74,
+  "end": 49.81
+ },
+ {
+  "word": "air",
+  "start": 49.81,
+  "end": 50.17
+ },
+ {
+  "word": "itself",
+  "start": 50.17,
+  "end": 50.65
+ },
+ {
+  "word": "freezes",
+  "start": 50.65,
+  "end": 51.39
+ },
+ {
+  "word": "and",
+  "start": 51.39,
+  "end": 51.51
+ },
+ {
+  "word": "falls",
+  "start": 51.51,
+  "end": 52.02
+ },
+ {
+  "word": "as",
+  "start": 52.02,
+  "end": 52.1
+ },
+ {
+  "word": "snow",
+  "start": 52.1,
+  "end": 52.68
+ },
+ {
+  "word": "But",
+  "start": 53.1,
+  "end": 53.33
+ },
+ {
+  "word": "deep",
+  "start": 53.33,
+  "end": 53.79
+ },
+ {
+  "word": "under",
+  "start": 53.79,
+  "end": 54.05
+ },
+ {
+  "word": "the",
+  "start": 54.05,
+  "end": 54.24
+ },
+ {
+  "word": "ice",
+  "start": 54.24,
+  "end": 54.78
+ },
+ {
+  "word": "around",
+  "start": 54.78,
+  "end": 55.24
+ },
+ {
+  "word": "volcanic",
+  "start": 55.24,
+  "end": 55.93
+ },
+ {
+  "word": "vents",
+  "start": 55.93,
+  "end": 56.52
+ },
+ {
+  "word": "tube",
+  "start": 56.71,
+  "end": 57.01
+ },
+ {
+  "word": "worms",
+  "start": 57.01,
+  "end": 57.39
+ },
+ {
+  "word": "and",
+  "start": 57.39,
+  "end": 57.5
+ },
+ {
+  "word": "bacteria",
+  "start": 57.5,
+  "end": 58.09
+ },
+ {
+  "word": "keep",
+  "start": 58.09,
+  "end": 58.39
+ },
+ {
+  "word": "living",
+  "start": 58.39,
+  "end": 58.91
+ },
+ {
+  "word": "Life",
+  "start": 59.57,
+  "end": 59.95
+ },
+ {
+  "word": "thrives",
+  "start": 59.95,
+  "end": 60.79
+ },
+ {
+  "word": "in",
+  "start": 60.79,
+  "end": 61.0
+ },
+ {
+  "word": "the",
+  "start": 61.0,
+  "end": 61.09
+ },
+ {
+  "word": "dark",
+  "start": 61.09,
+  "end": 61.69
+ },
+ {
+  "word": "And",
+  "start": 62.14,
+  "end": 62.49
+ },
+ {
+  "word": "the",
+  "start": 62.49,
+  "end": 62.57
+ },
+ {
+  "word": "survivors",
+  "start": 62.57,
+  "end": 63.56
+ },
+ {
+  "word": "Who",
+  "start": 63.67,
+  "end": 63.92
+ },
+ {
+  "word": "knows",
+  "start": 63.92,
+  "end": 64.41
+ },
+ {
+  "word": "In",
+  "start": 64.82,
+  "end": 65.0
+ },
+ {
+  "word": "a",
+  "start": 65.0,
+  "end": 65.09
+ },
+ {
+  "word": "few",
+  "start": 65.09,
+  "end": 65.56
+ },
+ {
+  "word": "million",
+  "start": 65.56,
+  "end": 66.11
+ },
+ {
+  "word": "years",
+  "start": 66.11,
+  "end": 66.6
+ },
+ {
+  "word": "they",
+  "start": 66.6,
+  "end": 66.77
+ },
+ {
+  "word": "might",
+  "start": 66.77,
+  "end": 67.03
+ },
+ {
+  "word": "not",
+  "start": 67.03,
+  "end": 67.29
+ },
+ {
+  "word": "look",
+  "start": 67.29,
+  "end": 67.53
+ },
+ {
+  "word": "human",
+  "start": 67.53,
+  "end": 67.91
+ },
+ {
+  "word": "at",
+  "start": 67.91,
+  "end": 68.06
+ },
+ {
+  "word": "all",
+  "start": 68.06,
+  "end": 68.46
+ }
+]

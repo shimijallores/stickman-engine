@@ -1,0 +1,14 @@
+# WHAT THE USER LIKES (approved choices — keep doing these; add every new approval)
+## Story / script
+- "What happens" timelines beat personal-character stories for what-if topics: the user reframed "Earth ejected" from a one-character story to a doomsday timeline (DAY 1 → MONTH 1 → MONTH 3 → YEAR 1 → 10,000 YEARS). One concrete consequence per short line.
+- Hook = one big literal visual metaphor of the premise (a giant cosmic slingshot firing Earth out of the solar system), under the plain hook question VO.
+- Ending = hopeful twist + a character reveal: "life thrives in the dark", then a cute future being (green alien descended from the survivors) walks in and waves. Not a bleak fade-out.
+- Keep VO lines the user approved word-for-word when only the visuals change ("I still like the day one voiceover, I just want the bg to be the slingshot").
+## Look
+- Time stamps on flash cuts (big DAY 1 / MONTH 3 / YEAR 1, green for the far-future stamp).
+- Fresh cast each video; recurring props of the cast (Maya's lime headphones) reused on the alien to hint ancestry.
+- Warm shelter light vs icy world contrast; glowing fungus to show deep time.
+## Voice
+- Qwen `ryan`, even pacing, consistent accent across lines (rules/VOICE-QWEN.md).
+## Process
+- Revisions are targeted: "it's a good video, let's just change some stuff" → change only those items, keep the rest; ship as v2, v3 ….
