@@ -22,7 +22,7 @@ if todo:
     import torch
     from qwen_tts import Qwen3TTSModel
     torch.set_num_threads(max(1, os.cpu_count() - 1)); t0 = time.time()
-    m = Qwen3TTSModel.from_pretrained(model_id, device_map="cpu", dtype=torch.float32, attn_implementation="eager")
+    m = Qwen3TTSModel.from_pretrained(model_id, device_map=("cuda:0" if torch.cuda.is_available() and os.environ.get("QWEN_DEVICE", "cuda") != "cpu" else "cpu"), dtype=torch.float32, attn_implementation="eager")
     open(os.path.join(out, "speakers.txt"), "w").write("\n".join(m.get_supported_speakers() or []))
     print("loaded in %.0fs" % (time.time() - t0), flush=True)
     for i in todo:

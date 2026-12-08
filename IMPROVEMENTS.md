@@ -6,6 +6,7 @@ Read this together with `CLAUDE.md`. The details live in `rules/`; this file is 
 |---|---|---|
 | Lighthouse "Last Light" | `deliver/lighthouse_last_light.mp4` | first Qwen-voice video |
 | Earth kicked out of the solar system (doomsday timeline) | `deliver/earth_kicked_out_v3.mp4` (64 s, -13.9 LUFS) | v1 → v2 (voice pacing, alien ending) → v3 (fixed "Day one" + "off our orbit") |
+| Earth split in half (fantasy what-if) | `deliver/earth_split_in_half_v4.mp4` (63 s, -14.0 LUFS) | hook → "You see," flow; farmer Walt + June + Kemi (rig/defs7.js); split-Earth morph, rings, farm/road/beach sets (engine3d/es*.js); voice redone 4x, v4 = plain recipe + brisk takes (see VOICE-QWEN "Lessons"); SFX audio-studio/sfx_split.py |
 | Channel branding (mascot Pip) | `deliver/brand/` | profile 800x800, banner 2560x1440, character sheet |
 
 Source of the doomsday video (kept so it can be re-rendered or reused): `engine3d/dm*.js`, `dm.html`, `rig/defs6.js`, VO in `engine3d/dmvo2/`, SFX `audio-studio/sfx_doomsday.py`.
@@ -28,6 +29,10 @@ Re-render: rebuild frames with `engine3d/dmshot.mjs` (6 workers, ports 8400+), t
 - Flash cuts with big time stamps between eras.
 - Hopeful twist ending with a character reveal (life thrives; a green alien descendant waves).
 - Revisions: change only what was asked, keep the rest, ship v2/v3.
+
+## 1b. Voice lessons (Earth split)
+- Plain recipe wins: fresh per-line takes, seed retakes picked by measurement (brisk + lively), even_pace with tight pauses, no speed-up. Speed-ups, leveling, pitch-matching were all rejected. Details: `rules/VOICE-QWEN.md` → Lessons.
+- Qwen on the GPU (CUDA torch): ~10 s per line.
 
 ## 2b. Script flow — `rules/SCRIPT-FORMULA.md`
 - Hook as a strange concrete fact, then "You see, ..." into the story, payoff calls back the hook, one-line button. Modelled on the flow of Ricks Clips Shorts.

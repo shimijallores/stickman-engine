@@ -1,0 +1,872 @@
+[
+ {
+  "word": "The",
+  "start": 0.25,
+  "end": 0.44
+ },
+ {
+  "word": "Earth",
+  "start": 0.44,
+  "end": 0.66
+ },
+ {
+  "word": "split",
+  "start": 0.66,
+  "end": 1.05
+ },
+ {
+  "word": "into",
+  "start": 1.05,
+  "end": 1.23
+ },
+ {
+  "word": "two",
+  "start": 1.23,
+  "end": 1.49
+ },
+ {
+  "word": "perfect",
+  "start": 1.49,
+  "end": 1.86
+ },
+ {
+  "word": "halves",
+  "start": 1.86,
+  "end": 2.34
+ },
+ {
+  "word": "and",
+  "start": 2.47,
+  "end": 2.76
+ },
+ {
+  "word": "a",
+  "start": 2.76,
+  "end": 2.8
+ },
+ {
+  "word": "farmer",
+  "start": 2.8,
+  "end": 3.3
+ },
+ {
+  "word": "in",
+  "start": 3.3,
+  "end": 3.39
+ },
+ {
+  "word": "Kansas",
+  "start": 3.39,
+  "end": 3.86
+ },
+ {
+  "word": "watched",
+  "start": 3.86,
+  "end": 4.18
+ },
+ {
+  "word": "the",
+  "start": 4.18,
+  "end": 4.3
+ },
+ {
+  "word": "other",
+  "start": 4.3,
+  "end": 4.46
+ },
+ {
+  "word": "half",
+  "start": 4.46,
+  "end": 4.8
+ },
+ {
+  "word": "rise",
+  "start": 4.8,
+  "end": 5.11
+ },
+ {
+  "word": "into",
+  "start": 5.11,
+  "end": 5.24
+ },
+ {
+  "word": "the",
+  "start": 5.24,
+  "end": 5.31
+ },
+ {
+  "word": "sky",
+  "start": 5.31,
+  "end": 5.71
+ },
+ {
+  "word": "You",
+  "start": 5.94,
+  "end": 6.0
+ },
+ {
+  "word": "see",
+  "start": 6.0,
+  "end": 6.5
+ },
+ {
+  "word": "the",
+  "start": 6.5,
+  "end": 6.6
+ },
+ {
+  "word": "cut",
+  "start": 6.6,
+  "end": 6.88
+ },
+ {
+  "word": "went",
+  "start": 6.88,
+  "end": 7.03
+ },
+ {
+  "word": "straight",
+  "start": 7.03,
+  "end": 7.44
+ },
+ {
+  "word": "through",
+  "start": 7.44,
+  "end": 7.57
+ },
+ {
+  "word": "the",
+  "start": 7.57,
+  "end": 7.65
+ },
+ {
+  "word": "core",
+  "start": 7.65,
+  "end": 8.1
+ },
+ {
+  "word": "and",
+  "start": 8.21,
+  "end": 8.33
+ },
+ {
+  "word": "something",
+  "start": 8.33,
+  "end": 8.76
+ },
+ {
+  "word": "held",
+  "start": 8.76,
+  "end": 9.03
+ },
+ {
+  "word": "the",
+  "start": 9.03,
+  "end": 9.12
+ },
+ {
+  "word": "two",
+  "start": 9.12,
+  "end": 9.39
+ },
+ {
+  "word": "halves",
+  "start": 9.39,
+  "end": 9.76
+ },
+ {
+  "word": "apart",
+  "start": 9.76,
+  "end": 10.2
+ },
+ {
+  "word": "Minute",
+  "start": 10.44,
+  "end": 10.84
+ },
+ {
+  "word": "one",
+  "start": 10.84,
+  "end": 11.24
+ },
+ {
+  "word": "The",
+  "start": 11.24,
+  "end": 11.63
+ },
+ {
+  "word": "edge",
+  "start": 11.63,
+  "end": 11.92
+ },
+ {
+  "word": "of",
+  "start": 11.92,
+  "end": 11.98
+ },
+ {
+  "word": "the",
+  "start": 11.98,
+  "end": 12.04
+ },
+ {
+  "word": "world",
+  "start": 12.04,
+  "end": 12.45
+ },
+ {
+  "word": "became",
+  "start": 12.45,
+  "end": 12.84
+ },
+ {
+  "word": "a",
+  "start": 12.84,
+  "end": 12.87
+ },
+ {
+  "word": "waterfall",
+  "start": 12.87,
+  "end": 13.62
+ },
+ {
+  "word": "Oceans",
+  "start": 13.87,
+  "end": 14.31
+ },
+ {
+  "word": "poured",
+  "start": 14.31,
+  "end": 14.58
+ },
+ {
+  "word": "off",
+  "start": 14.58,
+  "end": 14.71
+ },
+ {
+  "word": "the",
+  "start": 14.71,
+  "end": 14.8
+ },
+ {
+  "word": "cliff",
+  "start": 14.8,
+  "end": 15.2
+ },
+ {
+  "word": "into",
+  "start": 15.2,
+  "end": 15.36
+ },
+ {
+  "word": "space",
+  "start": 15.36,
+  "end": 15.78
+ },
+ {
+  "word": "and",
+  "start": 15.9,
+  "end": 16.01
+ },
+ {
+  "word": "froze",
+  "start": 16.01,
+  "end": 16.43
+ },
+ {
+  "word": "into",
+  "start": 16.43,
+  "end": 16.59
+ },
+ {
+  "word": "glittering",
+  "start": 16.59,
+  "end": 17.13
+ },
+ {
+  "word": "rings",
+  "start": 17.13,
+  "end": 17.56
+ },
+ {
+  "word": "Hour",
+  "start": 17.79,
+  "end": 18.14
+ },
+ {
+  "word": "one",
+  "start": 18.14,
+  "end": 18.63
+ },
+ {
+  "word": "The",
+  "start": 18.85,
+  "end": 18.94
+ },
+ {
+  "word": "flat",
+  "start": 18.94,
+  "end": 19.33
+ },
+ {
+  "word": "side",
+  "start": 19.33,
+  "end": 19.6
+ },
+ {
+  "word": "glowed",
+  "start": 19.6,
+  "end": 19.99
+ },
+ {
+  "word": "orange",
+  "start": 19.99,
+  "end": 20.61
+ },
+ {
+  "word": "A",
+  "start": 20.83,
+  "end": 20.86
+ },
+ {
+  "word": "sea",
+  "start": 20.86,
+  "end": 21.22
+ },
+ {
+  "word": "of",
+  "start": 21.22,
+  "end": 21.33
+ },
+ {
+  "word": "melted",
+  "start": 21.33,
+  "end": 21.85
+ },
+ {
+  "word": "iron",
+  "start": 21.85,
+  "end": 22.32
+ },
+ {
+  "word": "as",
+  "start": 22.45,
+  "end": 22.69
+ },
+ {
+  "word": "hot",
+  "start": 22.69,
+  "end": 22.8
+ },
+ {
+  "word": "as",
+  "start": 22.8,
+  "end": 22.86
+ },
+ {
+  "word": "the",
+  "start": 22.86,
+  "end": 23.06
+ },
+ {
+  "word": "surface",
+  "start": 23.06,
+  "end": 23.58
+ },
+ {
+  "word": "of",
+  "start": 23.58,
+  "end": 23.69
+ },
+ {
+  "word": "the",
+  "start": 23.69,
+  "end": 23.77
+ },
+ {
+  "word": "sun",
+  "start": 23.77,
+  "end": 24.2
+ },
+ {
+  "word": "lit",
+  "start": 24.31,
+  "end": 24.61
+ },
+ {
+  "word": "up",
+  "start": 24.61,
+  "end": 24.75
+ },
+ {
+  "word": "the",
+  "start": 24.75,
+  "end": 24.83
+ },
+ {
+  "word": "night",
+  "start": 24.83,
+  "end": 25.26
+ },
+ {
+  "word": "Everyone",
+  "start": 25.51,
+  "end": 26.02
+ },
+ {
+  "word": "fled",
+  "start": 26.02,
+  "end": 26.32
+ },
+ {
+  "word": "inland",
+  "start": 26.32,
+  "end": 27.02
+ },
+ {
+  "word": "away",
+  "start": 27.02,
+  "end": 27.31
+ },
+ {
+  "word": "from",
+  "start": 27.31,
+  "end": 27.5
+ },
+ {
+  "word": "the",
+  "start": 27.5,
+  "end": 27.65
+ },
+ {
+  "word": "edge",
+  "start": 27.65,
+  "end": 27.98
+ },
+ {
+  "word": "Scientists",
+  "start": 28.26,
+  "end": 28.92
+ },
+ {
+  "word": "drove",
+  "start": 28.92,
+  "end": 29.31
+ },
+ {
+  "word": "straight",
+  "start": 29.31,
+  "end": 29.73
+ },
+ {
+  "word": "toward",
+  "start": 29.73,
+  "end": 30.14
+ },
+ {
+  "word": "it",
+  "start": 30.14,
+  "end": 30.32
+ },
+ {
+  "word": "Because",
+  "start": 30.58,
+  "end": 30.97
+ },
+ {
+  "word": "they",
+  "start": 30.97,
+  "end": 31.18
+ },
+ {
+  "word": "knew",
+  "start": 31.18,
+  "end": 31.5
+ },
+ {
+  "word": "what",
+  "start": 31.5,
+  "end": 31.73
+ },
+ {
+  "word": "would",
+  "start": 31.73,
+  "end": 31.88
+ },
+ {
+  "word": "happen",
+  "start": 31.88,
+  "end": 32.26
+ },
+ {
+  "word": "next",
+  "start": 32.26,
+  "end": 32.71
+ },
+ {
+  "word": "Gravity",
+  "start": 32.95,
+  "end": 33.67
+ },
+ {
+  "word": "hates",
+  "start": 33.67,
+  "end": 34.24
+ },
+ {
+  "word": "corners",
+  "start": 34.24,
+  "end": 34.88
+ },
+ {
+  "word": "It",
+  "start": 35.11,
+  "end": 35.26
+ },
+ {
+  "word": "pulls",
+  "start": 35.26,
+  "end": 35.81
+ },
+ {
+  "word": "every",
+  "start": 35.81,
+  "end": 36.44
+ },
+ {
+  "word": "rock",
+  "start": 36.44,
+  "end": 36.85
+ },
+ {
+  "word": "toward",
+  "start": 36.85,
+  "end": 37.14
+ },
+ {
+  "word": "the",
+  "start": 37.14,
+  "end": 37.21
+ },
+ {
+  "word": "middle",
+  "start": 37.21,
+  "end": 37.64
+ },
+ {
+  "word": "like",
+  "start": 37.75,
+  "end": 37.95
+ },
+ {
+  "word": "hands",
+  "start": 37.95,
+  "end": 38.23
+ },
+ {
+  "word": "squeezing",
+  "start": 38.23,
+  "end": 38.67
+ },
+ {
+  "word": "clay",
+  "start": 38.67,
+  "end": 38.96
+ },
+ {
+  "word": "into",
+  "start": 38.96,
+  "end": 39.25
+ },
+ {
+  "word": "a",
+  "start": 39.25,
+  "end": 39.28
+ },
+ {
+  "word": "ball",
+  "start": 39.28,
+  "end": 39.67
+ },
+ {
+  "word": "Day",
+  "start": 39.95,
+  "end": 40.11
+ },
+ {
+  "word": "thirty",
+  "start": 40.11,
+  "end": 40.65
+ },
+ {
+  "word": "Mountains",
+  "start": 40.85,
+  "end": 41.2
+ },
+ {
+  "word": "slumped",
+  "start": 41.2,
+  "end": 41.67
+ },
+ {
+  "word": "The",
+  "start": 42.05,
+  "end": 42.13
+ },
+ {
+  "word": "cliffs",
+  "start": 42.13,
+  "end": 42.39
+ },
+ {
+  "word": "sank",
+  "start": 42.39,
+  "end": 42.8
+ },
+ {
+  "word": "The",
+  "start": 43.04,
+  "end": 43.15
+ },
+ {
+  "word": "two",
+  "start": 43.15,
+  "end": 43.56
+ },
+ {
+  "word": "halves",
+  "start": 43.56,
+  "end": 44.03
+ },
+ {
+  "word": "slowly",
+  "start": 44.03,
+  "end": 44.57
+ },
+ {
+  "word": "rounded",
+  "start": 44.57,
+  "end": 44.95
+ },
+ {
+  "word": "off",
+  "start": 44.95,
+  "end": 45.28
+ },
+ {
+  "word": "Year",
+  "start": 45.51,
+  "end": 45.73
+ },
+ {
+  "word": "one",
+  "start": 45.73,
+  "end": 46.13
+ },
+ {
+  "word": "Now",
+  "start": 46.35,
+  "end": 46.63
+ },
+ {
+  "word": "two",
+  "start": 46.63,
+  "end": 46.98
+ },
+ {
+  "word": "smaller",
+  "start": 46.98,
+  "end": 47.4
+ },
+ {
+  "word": "worlds",
+  "start": 47.4,
+  "end": 47.83
+ },
+ {
+  "word": "circle",
+  "start": 47.83,
+  "end": 48.24
+ },
+ {
+  "word": "each",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "other",
+  "start": 48.4,
+  "end": 48.73
+ },
+ {
+  "word": "Gravity",
+  "start": 48.96,
+  "end": 49.55
+ },
+ {
+  "word": "is",
+  "start": 49.55,
+  "end": 49.71
+ },
+ {
+  "word": "weaker",
+  "start": 49.71,
+  "end": 50.29
+ },
+ {
+  "word": "so",
+  "start": 50.41,
+  "end": 50.64
+ },
+ {
+  "word": "you",
+  "start": 50.64,
+  "end": 50.78
+ },
+ {
+  "word": "can",
+  "start": 50.78,
+  "end": 50.98
+ },
+ {
+  "word": "jump",
+  "start": 50.98,
+  "end": 51.37
+ },
+ {
+  "word": "a",
+  "start": 51.37,
+  "end": 51.41
+ },
+ {
+  "word": "quarter",
+  "start": 51.41,
+  "end": 51.78
+ },
+ {
+  "word": "higher",
+  "start": 51.78,
+  "end": 52.18
+ },
+ {
+  "word": "And",
+  "start": 52.5,
+  "end": 52.64
+ },
+ {
+  "word": "that",
+  "start": 52.64,
+  "end": 52.79
+ },
+ {
+  "word": "farmer",
+  "start": 52.79,
+  "end": 53.38
+ },
+ {
+  "word": "in",
+  "start": 53.38,
+  "end": 53.47
+ },
+ {
+  "word": "Kansas",
+  "start": 53.47,
+  "end": 54.09
+ },
+ {
+  "word": "Every",
+  "start": 54.31,
+  "end": 54.7
+ },
+ {
+  "word": "night",
+  "start": 54.7,
+  "end": 55.14
+ },
+ {
+  "word": "he",
+  "start": 55.32,
+  "end": 55.49
+ },
+ {
+  "word": "looks",
+  "start": 55.49,
+  "end": 55.8
+ },
+ {
+  "word": "up",
+  "start": 55.8,
+  "end": 55.97
+ },
+ {
+  "word": "at",
+  "start": 55.97,
+  "end": 56.09
+ },
+ {
+  "word": "the",
+  "start": 56.09,
+  "end": 56.25
+ },
+ {
+  "word": "other",
+  "start": 56.25,
+  "end": 56.5
+ },
+ {
+  "word": "half",
+  "start": 56.5,
+  "end": 56.84
+ },
+ {
+  "word": "of",
+  "start": 56.84,
+  "end": 56.92
+ },
+ {
+  "word": "his",
+  "start": 56.92,
+  "end": 57.07
+ },
+ {
+  "word": "planet",
+  "start": 57.07,
+  "end": 57.67
+ },
+ {
+  "word": "Somewhere",
+  "start": 57.9,
+  "end": 58.46
+ },
+ {
+  "word": "up",
+  "start": 58.46,
+  "end": 58.58
+ },
+ {
+  "word": "there",
+  "start": 58.58,
+  "end": 58.97
+ },
+ {
+  "word": "someone",
+  "start": 59.08,
+  "end": 59.56
+ },
+ {
+  "word": "is",
+  "start": 59.56,
+  "end": 59.93
+ },
+ {
+  "word": "looking",
+  "start": 59.93,
+  "end": 60.36
+ },
+ {
+  "word": "back",
+  "start": 60.36,
+  "end": 60.8
+ }
+]

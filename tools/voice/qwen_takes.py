@@ -7,7 +7,7 @@ import numpy as np, soundfile as sf, torch
 from qwen_tts import Qwen3TTSModel
 out, n, phrases = sys.argv[1], int(sys.argv[2]), sys.argv[3:]
 os.makedirs(out, exist_ok=True); torch.set_num_threads(max(1, os.cpu_count() - 1))
-m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", device_map="cpu", dtype=torch.float32, attn_implementation="eager")
+m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", device_map=("cuda:0" if torch.cuda.is_available() and os.environ.get("QWEN_DEVICE", "cuda") != "cpu" else "cpu"), dtype=torch.float32, attn_implementation="eager")
 for k, ph in enumerate(phrases):
     for j in range(n):
         torch.manual_seed(5000 + 131 * j + 17 * k); t0 = time.time()

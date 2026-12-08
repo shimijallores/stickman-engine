@@ -1,7 +1,7 @@
 # PIPELINE CHECKLIST (tick every box; do not skip)
 0. [ ] Training gate done (rules summary sent). `bash 00-setup/setup.sh` passed.
 1. [ ] Topic + script in the `rules/SCRIPT-FORMULA.md` flow (hook fact → "You see," → stakes → obvious way → hidden force → payoff → button), ~150-165 words for ~60 s. Save `script.txt`.
-2. [ ] VO = Qwen3-TTS `ryan`, follow `rules/VOICE-QWEN.md` exactly: generate per line → align → stretch_check → retake bad lines/phrases → pitch-check the takes → even_pace (cap 1.3x) → re-align → make_timing. Save `words.json` + `timing.js`. (vsub only if the user asks for it.)
+2. [ ] VO = Qwen3-TTS `ryan`, follow `rules/VOICE-QWEN.md` exactly (incl. its "Lessons" section): generate per line → align → stretch_check → retake bad lines/phrases → pitch-check the takes → even_pace (cap 1.3x) → re-align → make_timing. Save `words.json` + `timing.js`. (vsub only if the user asks for it.)
 3. [ ] Cast brief + NEW `defsN.js` (CHARACTER-BIBLE). Render a character sheet and look.
 4. [ ] World layout numbers + build (`*World.js`), test render of empty world from 3 angles.
 5. [ ] Choreography tables (`*Anim.js`) keyed to word times; acting (`*Acting.js`).

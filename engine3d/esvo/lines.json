@@ -1,0 +1,111 @@
+{
+ "speaker": "ryan",
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "lines": [
+  {
+   "text": "The Earth split into two perfect halves,",
+   "start": 0.25,
+   "end": 2.456
+  },
+  {
+   "text": "and a farmer in Kansas watched the other half rise into the sky.",
+   "start": 2.576,
+   "end": 6.036
+  },
+  {
+   "text": "You see, the cut went straight through the core,",
+   "start": 6.356,
+   "end": 11.763
+  },
+  {
+   "text": "and something held the two halves apart.",
+   "start": 11.883,
+   "end": 13.998
+  },
+  {
+   "text": "Minnit one. The edge of the world became a waterfall.",
+   "start": 14.318,
+   "end": 17.719
+  },
+  {
+   "text": "Oceans poured off the cliff into space, and froze into glittering rings.",
+   "start": 18.039,
+   "end": 22.492
+  },
+  {
+   "text": "Hour one. The flat side glowed orange.",
+   "start": 22.812,
+   "end": 26.154
+  },
+  {
+   "text": "A sea of melted iron, as hot as the surface of the sun, lit up the night.",
+   "start": 26.474,
+   "end": 32.074
+  },
+  {
+   "text": "Everyone fled inland, away from the edge.",
+   "start": 32.394,
+   "end": 36.61
+  },
+  {
+   "text": "Scientists drove straight toward it.",
+   "start": 36.93,
+   "end": 39.441
+  },
+  {
+   "text": "Because they knew what would happen next.",
+   "start": 39.761,
+   "end": 42.138
+  },
+  {
+   "text": "Gravity hates corners.",
+   "start": 42.458,
+   "end": 44.65
+  },
+  {
+   "text": "It pulls every rock toward the middle,",
+   "start": 44.97,
+   "end": 47.895
+  },
+  {
+   "text": "like hands squeezing clay into a ball.",
+   "start": 48.015,
+   "end": 50.153
+  },
+  {
+   "text": "Day thirty. Mountains slumped. The cliffs sank.",
+   "start": 50.473,
+   "end": 53.67
+  },
+  {
+   "text": "The two halves slowly rounded off.",
+   "start": 53.99,
+   "end": 56.55
+  },
+  {
+   "text": "Year one. Now two smaller worlds circle each other.",
+   "start": 56.87,
+   "end": 60.299
+  },
+  {
+   "text": "Gravity is weaker, so you can jump a quarter higher.",
+   "start": 60.619,
+   "end": 64.165
+  },
+  {
+   "text": "And that farmer in Kansas?",
+   "start": 64.485,
+   "end": 66.299
+  },
+  {
+   "text": "Every night, he looks up at the other half of his planet.",
+   "start": 66.619,
+   "end": 70.838
+  },
+  {
+   "text": "Somewhere up there, someone is looking back.",
+   "start": 71.158,
+   "end": 75.185
+  }
+ ]
+}

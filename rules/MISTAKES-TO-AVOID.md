@@ -51,3 +51,13 @@
 - One line rendered lower and flatter than the rest (116 Hz / 44 Hz range vs 131 / 77) → the user heard a "weird accent" on "off our orbit". Pitch-check every line against the voice median.
 - Squeezing short words harder than 1.3x with atempo made "Day one" glitch. Cap the squeeze (EVEN_MAXT) and leave hand-picked takes unsqueezed (EVEN_SKIP).
 - Retaking a line can make it worse (a retake stretched "size" to 0.89 s): always re-check, keep the original if worse.
+
+## Earth-split video lessons (self-caught, 2026-12-08)
+- A sky dome with `transparent: true` is drawn AFTER opaque objects, so it covered a planet placed beyond the dome radius. Make sky domes opaque (`depthWrite: false`, renderOrder -10), not transparent.
+- A partial SphereGeometry (thetaLength < π) still maps v 0..1 over the part, squeezing the whole texture (the polar ice landed on the cut edge). Remap with texture.repeat/offset (repeat.y = 0.5, offset.y = 0.5 for the upper half).
+- A scaled-up hemisphere "atmosphere" shell shows its open edge as a bright band at the cut. Don't put a shell on an open mesh.
+- Portrait shots from behind an actor: keep the actor within ~10° of the look line (Walt and Kemi were cut off at the frame edge on the first pass).
+- Flash cuts: a cut key 0.03 s after the previous key still left ONE frame interpolating between two locations 300 m apart (camera mid-air between farm and road). esCam.js now HOLDS the previous key up to a cut; the audit at step 3 can miss it, so audit every frame ±5 around each cut.
+- Old renders pile up fast (~1 GB per full 1,900-frame render). Delete superseded frame folders and versions after the user approves the next version.
+## Voice process lessons (user-caught, Earth split)
+- Five voice "improvements" in a row (speed-ups, leveling, take-picking, pitch-matching) all got rejected; the user finally asked to "redo the voice entirely, base it on our old video". Start from the plain VOICE-QWEN recipe and change ONE thing per draft.
